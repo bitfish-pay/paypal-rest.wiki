@@ -4,6 +4,11 @@
 
 for test, we should create a sandbox account for test.
 
+- bitfish-buyer-china@gmail.com
+
+  qwe123456
+
+
 ![](https://user-images.githubusercontent.com/42405899/59154310-fec1eb00-8aa1-11e9-85d1-71063f8a118f.png)
 
 ### create an app
